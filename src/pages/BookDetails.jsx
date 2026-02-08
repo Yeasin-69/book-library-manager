@@ -15,7 +15,7 @@ export default function BookDetails() {
 
   return (
     <div className="details">
-      <Link to="/books">⬅ Back to results</Link>
+      <Link to="/books">⬅ Back to result</Link>
 
       <h1>{book.title}</h1>
 
